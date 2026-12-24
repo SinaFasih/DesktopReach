@@ -1,5 +1,7 @@
 # DesktopReach
 
+**[Download DesktopReach 1.5.0 for macOS (.zip)](https://github.com/SinaFasih/DesktopReach/releases/download/v1.5.0/DesktopReach-1.5.0.zip)**
+
 DesktopReach is a free, open-source macOS menu-bar app for getting to your
 desktop with one click or a customizable keyboard shortcut.
 
